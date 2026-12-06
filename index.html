@@ -314,6 +314,8 @@ button{touch-action:manipulation}
 .qnav{position:fixed;left:0;right:0;bottom:0;z-index:6;margin:0;gap:6px;background:var(--bg);border-top:1px solid var(--line);padding:8px max(10px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
 .qnav .btn{min-height:48px;padding:8px 4px;font-size:14px;gap:4px}
 .xh .btn{padding-inline:10px}
+@media (max-width:520px){.xh .xh-lbl:not(.xh-lbl-k){display:none}}
+@media (max-width:420px){.xh .xh-lbl-k{display:none}}
 .timer{font-size:18px;padding:4px 8px}
 .opt{gap:12px;padding:10px 12px;font-size:16px}
 .opt[aria-checked=true],.opt.key,.opt.wrong{padding:9px 11px}
@@ -940,9 +942,9 @@ async function buangSesiKosong() {
 function konfirmasiUlangAwal() {
   const s = S.session; if (!s) return;
   const dijawab = s.soal_ids.filter(id => s.jawaban[id]).length, isTry = s.mode === 'tryout';
-  dialog({judul: isTry ? 'Ulang tryout dari awal?' : 'Ulang latihan dari awal?',
-    isi: `<p>${dijawab ? `${dijawab} jawaban yang sudah terisi akan dihapus` : 'Sesi ini akan dihapus'} dan tidak dicatat di riwayat maupun statistik.</p><p>${isTry ? 'Tryout baru langsung dimulai dengan waktu penuh.' : 'Latihan baru langsung dimulai dengan subtopik yang sama.'}</p>`,
-    aksi: [{label: 'Batal'}, {label: 'Ulang dari awal', primary: true, fn: ulangDariAwal}]});
+  dialog({judul: isTry ? 'Reset tryout dan ulang dari awal?' : 'Reset latihan dan ulang dari awal?',
+    isi: `<p><b>Semua akan diulang dari awal.</b> ${dijawab ? `${dijawab} jawaban yang sudah kamu isi` : 'Sesi ini'}, tanda ragu-ragu, dan ${isTry ? 'sisa waktu' : 'progresmu'} akan dihapus dan tidak dicatat di riwayat maupun statistik.</p><p>${isTry ? 'Tryout baru langsung dimulai dengan soal yang diacak ulang dan waktu penuh.' : 'Latihan baru langsung dimulai dengan subtopik yang sama dan soal yang diacak ulang.'} Langkah ini tidak bisa dibatalkan.</p>`,
+    aksi: [{label: 'Batal'}, {label: 'Ya, reset', danger: true, fn: ulangDariAwal}]});
 }
 async function ulangDariAwal() {
   const s = S.session;
@@ -1148,7 +1150,7 @@ function vHome() {
     const sisa = sisaDetik(), dijawab = s.soal_ids.filter(id => s.jawaban[id]).length;
     main = kartu({cls: 'act-primary', ikon: 'clock', attr: 'data-main data-act="lanjut"', t: `Lanjutkan ${esc(s.judul || 'Tryout')}`,
       d: `<span class="num">${sisa !== null ? `Sisa waktu <span id="sisa-home">${fmtClock(sisa)}</span> · ` : ''}${dijawab} dari ${s.soal_ids.length} soal terjawab</span>`, go: `Lanjutkan${ic('arrow')}`});
-    reset = kartu({attr: 'data-act="ulang-awal"', ikon: 'refresh', t: 'Ulang dari awal', d: 'Hapus jawaban, mulai lagi', go: '<span></span>'});
+    reset = kartu({attr: 'data-act="ulang-awal"', ikon: 'refresh', t: 'Reset, ulang dari awal', d: 'Hapus semua jawaban, mulai lagi', go: '<span></span>'});
   } else {
     const desc = S.load.bank && !S.bank.size ? 'Memuat bank soal' : nTry >= 110 ? 'Pilih paket: standar 110 soal (100 menit), 100 soal (90 menit), atau Sesi Cepat 50 soal (45 menit)' : nTry ? `${nTry} soal tersedia · ${Math.round(durasiUntuk(nTry) / 60)} menit (tryout penuh 110 soal setelah bank soal lengkap)` : 'Bank soal masih kosong';
     main = kartu({cls: 'act-primary', ikon: 'clock', attr: 'data-main data-act="tryout"', off: !nTry, offLabel: 'Belum tersedia', t: 'Mulai Tryout', d: esc(desc), go: `Mulai${ic('arrow')}`});
@@ -1239,7 +1241,7 @@ function vExam() {
     : `<div class="empty"><p>Soal ini sudah tidak ada di bank soal. Lanjutkan ke soal berikutnya; soal ini dinilai kosong.</p></div>`;
   const hint = S.ui.hint && isTry ? `<div class="hint" role="note"><span>Pintasan keyboard:</span><span><kbd>A</kbd>–<kbd>E</kbd> pilih jawaban</span><span><kbd>←</kbd> <kbd>→</kbd> pindah soal</span><span><kbd>R</kbd> ragu-ragu</span><span><kbd>G</kbd> daftar soal</span><button class="btn btn-sm btn-quiet" data-act="hint-ok">Mengerti</button></div>` : '';
   return `<div class="exam">
-    <header class="xh"><div class="l"><button class="btn btn-quiet" data-act="keluar">${ic('exit')}<span>Keluar</span></button></div>
+    <header class="xh"><div class="l"><button class="btn btn-quiet" data-act="keluar" aria-label="Keluar">${ic('exit')}<span class="xh-lbl xh-lbl-k">Keluar</span></button><button class="btn btn-quiet" data-act="ulang-awal" aria-label="Reset, ulang dari awal">${ic('refresh')}<span class="xh-lbl">Reset</span></button></div>
       ${timer}
       <div class="r"><button class="btn btn-quiet" data-act="bantuan" aria-label="Pintasan keyboard">${ic('help')}</button><button class="btn btn-primary" data-act="selesai">Selesai</button></div></header>
     <div id="sync" class="sync" ${S.sesiSync === 'ok' ? 'hidden' : ''}>Belum tersimpan ke server. Jawabanmu aman di perangkat ini dan akan dikirim ulang otomatis.</div>
