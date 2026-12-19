@@ -1,0 +1,2330 @@
+[
+ {
+  "subtes": "TWK",
+  "topik": "Bahasa Indonesia",
+  "subtopik": "Bahasa Indonesia",
+  "tingkat": "mudah",
+  "teks": "Kelompok kata berikut yang semuanya ditulis dalam bentuk baku adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "praktek, kuitansi, ijazah"
+   },
+   {
+    "kunci": "B",
+    "teks": "praktek, kwitansi, ijasah"
+   },
+   {
+    "kunci": "C",
+    "teks": "praktik, kwitansi, ijazah"
+   },
+   {
+    "kunci": "D",
+    "teks": "praktik, kuitansi, ijazah"
+   },
+   {
+    "kunci": "E",
+    "teks": "praktik, kuitansi, ijasah"
+   }
+  ],
+  "pembahasan": "Menurut KBBI, bentuk bakunya adalah praktik (bukan praktek), kuitansi (bukan kwitansi), dan ijazah (bukan ijasah). Hanya D yang memakai ketiganya. Jawabannya D.\nB salah pada ketiga kata. C keliru pada kwitansi, A pada praktek, dan E pada ijasah.\nCara cepat: kerjakan per kata. Begitu satu kata tidak baku, coret seluruh pilihan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "D",
+  "id": "twk-20261219-001"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Bahasa Indonesia",
+  "subtopik": "Bahasa Indonesia",
+  "tingkat": "sedang",
+  "teks": "Kalimat yang penggunaan tanda komanya tepat adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Jakarta, merupakan pusat pemerintahan Indonesia."
+   },
+   {
+    "kunci": "B",
+    "teks": "Rapat koordinasi ditunda, karena hujan deras."
+   },
+   {
+    "kunci": "C",
+    "teks": "Oleh karena itu kita harus bersiap lebih awal."
+   },
+   {
+    "kunci": "D",
+    "teks": "Kepala bidang membaca laporan, dan langsung menandatanganinya."
+   },
+   {
+    "kunci": "E",
+    "teks": "Karena hujan deras, rapat koordinasi ditunda."
+   }
+  ],
+  "pembahasan": "Tanda koma dipakai sesudah anak kalimat yang mendahului induk kalimatnya. Pada E, anak kalimat \"Karena hujan deras\" berada di depan, sehingga diikuti koma. Jawabannya E.\nB salah karena anak kalimat yang berada di belakang induk kalimat tidak didahului koma. C salah karena ungkapan penghubung antarkalimat \"Oleh karena itu\" harus diikuti koma. D salah karena koma tidak dipakai di antara dua predikat yang subjeknya sama. A salah karena koma tidak boleh memisahkan subjek dari predikat.\nCara cepat: hafalkan pola \"anak kalimat, induk kalimat\" memakai koma, sedangkan \"induk kalimat anak kalimat\" tidak.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "E",
+  "id": "twk-20261219-002"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Bahasa Indonesia",
+  "subtopik": "Bahasa Indonesia",
+  "tingkat": "sedang",
+  "teks": "Kalimat yang menggunakan bentuk kata berimbuhan yang baku adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Cuaca buruk memengaruhi jadwal dan panitia mengubah rute."
+   },
+   {
+    "kunci": "B",
+    "teks": "Cuaca buruk mempengaruhi jadwal dan panitia merubah rute."
+   },
+   {
+    "kunci": "C",
+    "teks": "Cuaca buruk memengaruhi jadwal dan panitia merubah rute."
+   },
+   {
+    "kunci": "D",
+    "teks": "Cuaca buruk mempengaruhi jadwal dan panitia mengubah rute."
+   },
+   {
+    "kunci": "E",
+    "teks": "Cuaca buruk mempengaruhi jadwal dan panitia merobah rute."
+   }
+  ],
+  "pembahasan": "Kata dasar pengaruh diawali huruf p, sehingga luluh saat mendapat awalan me-: memengaruhi. Kata dasar ubah (bukan rubah) mendapat awalan meng- menjadi mengubah. A memakai keduanya. Jawabannya A.\nB, D, dan E memakai mempengaruhi. B, C, dan E memakai merubah atau merobah, yang berasal dari kata dasar yang keliru.\nCara cepat: ingat kaidah KTSP. Kata dasar berawalan k, t, s, p luluh saat mendapat awalan me- (memukul, menulis, menyapu, memengaruhi).",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "A",
+  "id": "twk-20261219-003"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Bahasa Indonesia",
+  "subtopik": "Bahasa Indonesia",
+  "tingkat": "sedang",
+  "teks": "Bacalah paragraf berikut.\n(1) Layanan administrasi kependudukan kini makin mudah diakses secara daring. (2) Warga dapat mengajukan perubahan data melalui aplikasi tanpa harus datang ke kantor. (3) Dokumen hasil layanan juga bisa diunduh dan dicetak sendiri. (4) Bahkan, warga dapat memantau status permohonannya kapan saja. (5) Dengan begitu, waktu dan biaya yang dikeluarkan warga menjadi lebih sedikit.\nGagasan utama paragraf tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Warga tidak perlu datang ke kantor kependudukan"
+   },
+   {
+    "kunci": "B",
+    "teks": "Layanan administrasi kependudukan makin mudah diakses secara daring"
+   },
+   {
+    "kunci": "C",
+    "teks": "Dokumen kependudukan dapat dicetak sendiri"
+   },
+   {
+    "kunci": "D",
+    "teks": "Warga dapat memantau status permohonan setiap saat"
+   },
+   {
+    "kunci": "E",
+    "teks": "Biaya pengurusan dokumen kependudukan menjadi lebih murah"
+   }
+  ],
+  "pembahasan": "Kalimat (1) menyatakan hal umum, dan kalimat (2) sampai (5) menjelaskan rinciannya. Ini paragraf deduktif dengan kalimat utama di awal. Gagasan utamanya adalah kemudahan akses layanan kependudukan secara daring. Jawabannya B.\nA, C, dan D adalah rincian pendukung dari kalimat (2), (3), dan (4). E adalah akibat yang disebut di kalimat (5).\nCara cepat: gagasan utama adalah kalimat yang bisa \"menaungi\" semua kalimat lain. Uji setiap pilihan: apakah kalimat lain menjadi penjelasnya?",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "B",
+  "id": "twk-20261219-004"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Bahasa Indonesia",
+  "subtopik": "Bahasa Indonesia",
+  "tingkat": "sulit",
+  "teks": "Kalimat yang penulisan gabungan katanya sesuai dengan EYD Edisi V adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mereka bekerja sama dan siap mempertanggung jawabkan hasilnya."
+   },
+   {
+    "kunci": "B",
+    "teks": "Mereka bekerjasama dan siap mempertanggungjawabkan hasilnya."
+   },
+   {
+    "kunci": "C",
+    "teks": "Mereka bekerja sama dan siap mempertanggungjawabkan hasilnya."
+   },
+   {
+    "kunci": "D",
+    "teks": "Mereka bekerjasama dan siap mempertanggung jawabkan hasilnya."
+   },
+   {
+    "kunci": "E",
+    "teks": "Mereka bekerja-sama dan siap mempertanggung-jawabkan hasilnya."
+   }
+  ],
+  "pembahasan": "Gabungan kata yang hanya mendapat awalan atau hanya akhiran tetap ditulis terpisah, misalnya bekerja sama. Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai, misalnya mempertanggungjawabkan. C memenuhi keduanya. Jawabannya C.\nA memisahkan mempertanggungjawabkan. B dan D menyambung bekerja sama. E memakai tanda hubung yang tidak diperlukan.\nCara cepat: ingat contoh pasangan bertanggung jawab (terpisah) dan pertanggungjawaban (serangkai).",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "C",
+  "id": "twk-20261219-005"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Empat konsensus kebangsaan",
+  "subtopik": "Bhinneka Tunggal Ika",
+  "tingkat": "mudah",
+  "teks": "Semboyan Bhinneka Tunggal Ika diambil dari kitab ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Negarakertagama karya Mpu Prapanca"
+   },
+   {
+    "kunci": "B",
+    "teks": "Bharatayuddha karya Mpu Sedah"
+   },
+   {
+    "kunci": "C",
+    "teks": "Arjunawiwaha karya Mpu Kanwa"
+   },
+   {
+    "kunci": "D",
+    "teks": "Sutasoma karya Mpu Tantular"
+   },
+   {
+    "kunci": "E",
+    "teks": "Sutasoma karya Mpu Prapanca"
+   }
+  ],
+  "pembahasan": "Bhinneka Tunggal Ika berasal dari Kitab Sutasoma yang ditulis Mpu Tantular pada masa Kerajaan Majapahit. Jawabannya D.\nA dan E menjebak karena Mpu Prapanca juga pujangga Majapahit, tetapi karyanya adalah Negarakertagama. C adalah karya Mpu Kanwa pada masa Kerajaan Kahuripan. B adalah karya Mpu Sedah dan Mpu Panuluh pada masa Kerajaan Kediri.\nCara cepat: pasangkan \"Sutasoma – Tantular – Bhinneka\" dan \"Negarakertagama – Prapanca – Majapahit\".",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "D",
+  "id": "twk-20261219-006"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Empat konsensus kebangsaan",
+  "subtopik": "Bhinneka Tunggal Ika",
+  "tingkat": "sedang",
+  "teks": "Ketentuan UUD NRI Tahun 1945 yang menyebut semboyan Bhinneka Tunggal Ika secara langsung terdapat pada ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pasal 35"
+   },
+   {
+    "kunci": "B",
+    "teks": "Pasal 36"
+   },
+   {
+    "kunci": "C",
+    "teks": "Pasal 36C"
+   },
+   {
+    "kunci": "D",
+    "teks": "Pasal 36B"
+   },
+   {
+    "kunci": "E",
+    "teks": "Pasal 36A"
+   }
+  ],
+  "pembahasan": "Pasal 36A UUD 1945 berbunyi: \"Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika.\" Jawabannya E.\nPasal 35 mengatur bendera negara. Pasal 36 mengatur bahasa negara. Pasal 36B mengatur lagu kebangsaan Indonesia Raya. Pasal 36C menyatakan ketentuan lebih lanjut diatur dengan undang-undang.\nCara cepat: urutan Pasal 35–36C adalah bendera, bahasa, lambang, lagu, lalu undang-undang pelaksana.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "E",
+  "id": "twk-20261219-007"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Empat konsensus kebangsaan",
+  "subtopik": "Bhinneka Tunggal Ika",
+  "tingkat": "sedang",
+  "teks": "Di kantor Anda bekerja pegawai dari berbagai suku dan agama. Menjelang perayaan hari besar salah satu agama, panitia kantor mengadakan acara kebersamaan. Sikap yang paling mencerminkan nilai Bhinneka Tunggal Ika adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Semua pegawai dilibatkan dalam acara kebersamaan sesuai batas keyakinan masing-masing tanpa paksaan"
+   },
+   {
+    "kunci": "B",
+    "teks": "Pegawai lain diminta mengikuti seluruh ritual ibadah agar terlihat kompak"
+   },
+   {
+    "kunci": "C",
+    "teks": "Hanya pegawai yang seagama dengan perayaan itu yang boleh menjadi panitia"
+   },
+   {
+    "kunci": "D",
+    "teks": "Acara ditiadakan agar tidak ada pegawai yang merasa tersisih"
+   },
+   {
+    "kunci": "E",
+    "teks": "Pegawai bebas tidak hadir tanpa perlu memberi ucapan kepada rekan yang merayakan"
+   }
+  ],
+  "pembahasan": "Bhinneka Tunggal Ika menekankan persatuan dalam keberagaman: perbedaan dihormati dan kebersamaan tetap dijaga. A melibatkan semua pegawai tanpa memaksa siapa pun melanggar keyakinannya. Jawabannya A.\nC bersifat eksklusif. B memaksakan ritual agama kepada pemeluk agama lain. D menghindari keberagaman alih-alih merawatnya. E bersikap acuh terhadap rekan kerja.\nCara cepat: jawaban terbaik biasanya menggabungkan dua hal, yaitu kebersamaan dan penghormatan terhadap batas keyakinan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "A",
+  "id": "twk-20261219-008"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Empat konsensus kebangsaan",
+  "subtopik": "Bhinneka Tunggal Ika",
+  "tingkat": "sulit",
+  "teks": "Dalam Kitab Sutasoma, kalimat Bhinneka Tunggal Ika dilanjutkan dengan tan hana dharma mangrwa. Makna lanjutan kalimat tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Berbeda-beda tetapi tetap satu jua"
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak ada kebenaran yang mendua"
+   },
+   {
+    "kunci": "C",
+    "teks": "Bersatu kita teguh, bercerai kita runtuh"
+   },
+   {
+    "kunci": "D",
+    "teks": "Tidak ada agama yang lebih tinggi dari kebenaran"
+   },
+   {
+    "kunci": "E",
+    "teks": "Semua perbedaan harus dihapuskan"
+   }
+  ],
+  "pembahasan": "Tan hana dharma mangrwa berarti \"tidak ada kebenaran (dharma) yang mendua\". Dalam konteks Sutasoma, kalimat itu menegaskan bahwa perbedaan ajaran tidak memecah kebenaran yang satu. Jawabannya B.\nA adalah arti Bhinneka Tunggal Ika sendiri, bukan lanjutannya. C adalah ungkapan persatuan yang populer, tetapi bukan dari Sutasoma. D adalah semboyan dari luar kitab ini. E bertentangan dengan semangat semboyan yang justru menghargai perbedaan.\nCara cepat: dharma berarti kebenaran atau ajaran, dan mangrwa berarti mendua.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "B",
+  "id": "twk-20261219-009"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Empat konsensus kebangsaan",
+  "subtopik": "NKRI",
+  "tingkat": "mudah",
+  "teks": "Pasal 1 ayat (1) UUD NRI Tahun 1945 menyatakan bahwa Negara Indonesia ialah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "negara federal yang berbentuk republik"
+   },
+   {
+    "kunci": "B",
+    "teks": "negara hukum yang berbentuk kesatuan"
+   },
+   {
+    "kunci": "C",
+    "teks": "negara kesatuan yang berbentuk republik"
+   },
+   {
+    "kunci": "D",
+    "teks": "negara kesatuan yang berbentuk monarki konstitusional"
+   },
+   {
+    "kunci": "E",
+    "teks": "negara serikat yang berkedaulatan rakyat"
+   }
+  ],
+  "pembahasan": "Bunyi Pasal 1 ayat (1): \"Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.\" Jawabannya C.\nA dan E menyebut federal atau serikat, padahal bentuk itu hanya sempat berlaku pada masa RIS (1949–1950). B mencampur Pasal 1 ayat (3) tentang negara hukum. D menyebut monarki, yang bukan bentuk pemerintahan Indonesia.\nCara cepat: Pasal 1 ayat (1) bentuk negara, ayat (2) kedaulatan rakyat, ayat (3) negara hukum.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "C",
+  "id": "twk-20261219-010"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Empat konsensus kebangsaan",
+  "subtopik": "NKRI",
+  "tingkat": "sedang",
+  "teks": "Menurut Pasal 37 ayat (5) UUD NRI Tahun 1945, hal yang tidak dapat dilakukan perubahan adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pembukaan UUD 1945"
+   },
+   {
+    "kunci": "B",
+    "teks": "sistem pemerintahan presidensial"
+   },
+   {
+    "kunci": "C",
+    "teks": "jumlah provinsi di Indonesia"
+   },
+   {
+    "kunci": "D",
+    "teks": "bentuk Negara Kesatuan Republik Indonesia"
+   },
+   {
+    "kunci": "E",
+    "teks": "masa jabatan Presiden"
+   }
+  ],
+  "pembahasan": "Pasal 37 ayat (5) berbunyi: \"Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.\" Jawabannya D.\nA menjebak: Pembukaan memang disepakati MPR untuk tidak diubah, tetapi kesepakatan itu tidak tertulis dalam Pasal 37 ayat (5). B, C, dan E bisa diatur atau diubah melalui ketentuan lain.\nCara cepat: perhatikan kata kunci di soal. Kalau soal menyebut pasal tertentu, jawab sesuai bunyi pasal itu, bukan kesepakatan politik di luarnya.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "D",
+  "id": "twk-20261219-011"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Empat konsensus kebangsaan",
+  "subtopik": "NKRI",
+  "tingkat": "sedang",
+  "teks": "Deklarasi Djuanda 13 Desember 1957 penting bagi keutuhan NKRI karena ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "menetapkan Pancasila sebagai dasar negara"
+   },
+   {
+    "kunci": "B",
+    "teks": "menetapkan batas zona ekonomi eksklusif 200 mil laut"
+   },
+   {
+    "kunci": "C",
+    "teks": "membentuk Republik Indonesia Serikat"
+   },
+   {
+    "kunci": "D",
+    "teks": "mengembalikan Irian Barat ke pangkuan Indonesia"
+   },
+   {
+    "kunci": "E",
+    "teks": "menyatakan laut di antara pulau-pulau Indonesia sebagai bagian wilayah Indonesia yang utuh"
+   }
+  ],
+  "pembahasan": "Deklarasi Djuanda menyatakan bahwa laut di sekitar, di antara, dan di dalam kepulauan Indonesia merupakan satu kesatuan wilayah. Prinsip negara kepulauan ini kemudian diakui dunia melalui UNCLOS 1982 dan dimuat dalam Pasal 25A UUD 1945. Jawabannya E.\nA terjadi pada 18 Agustus 1945. C terjadi pada 1949. D berkaitan dengan Pepera 1969. B diatur dalam UNCLOS 1982, bukan Deklarasi Djuanda.\nCara cepat: Djuanda = wawasan nusantara = laut sebagai pemersatu, bukan pemisah.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "E",
+  "id": "twk-20261219-012"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Empat konsensus kebangsaan",
+  "subtopik": "NKRI",
+  "tingkat": "sulit",
+  "teks": "Keberadaan Daerah Istimewa Yogyakarta dan Aceh sebagai daerah yang bersifat khusus atau istimewa dalam NKRI memiliki dasar konstitusional pada ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pasal 18B ayat (1) UUD 1945"
+   },
+   {
+    "kunci": "B",
+    "teks": "Pasal 18 ayat (1) UUD 1945"
+   },
+   {
+    "kunci": "C",
+    "teks": "Pasal 18A ayat (1) UUD 1945"
+   },
+   {
+    "kunci": "D",
+    "teks": "Pasal 1 ayat (1) UUD 1945"
+   },
+   {
+    "kunci": "E",
+    "teks": "Pasal 25A UUD 1945"
+   }
+  ],
+  "pembahasan": "Pasal 18B ayat (1) menyatakan bahwa negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan undang-undang. Jawabannya A.\nD mengatur bentuk negara kesatuan. B mengatur pembagian wilayah menjadi provinsi, kabupaten, dan kota. C mengatur hubungan wewenang pusat dan daerah. E mengatur wilayah negara kepulauan.\nCara cepat: Pasal 18 pembagian daerah, 18A hubungan pusat-daerah, 18B kekhususan dan masyarakat hukum adat.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "A",
+  "id": "twk-20261219-013"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Bela negara",
+  "subtopik": "Bela negara",
+  "tingkat": "mudah",
+  "teks": "Pasal UUD NRI Tahun 1945 yang menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pasal 27 ayat (1)"
+   },
+   {
+    "kunci": "B",
+    "teks": "Pasal 27 ayat (3)"
+   },
+   {
+    "kunci": "C",
+    "teks": "Pasal 27 ayat (2)"
+   },
+   {
+    "kunci": "D",
+    "teks": "Pasal 28"
+   },
+   {
+    "kunci": "E",
+    "teks": "Pasal 31 ayat (1)"
+   }
+  ],
+  "pembahasan": "Pasal 27 ayat (3): \"Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.\" Jawabannya B.\nPasal 27 ayat (1) mengatur kesamaan kedudukan di hadapan hukum dan pemerintahan. Ayat (2) mengatur hak atas pekerjaan dan penghidupan yang layak. Pasal 28 mengatur kemerdekaan berserikat dan berpendapat. Pasal 31 ayat (1) mengatur hak atas pendidikan.\nCara cepat: Pasal 27 berisi tiga hak warga negara: hukum, pekerjaan, lalu bela negara.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "B",
+  "id": "twk-20261219-014"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Bela negara",
+  "subtopik": "Bela negara",
+  "tingkat": "sedang",
+  "teks": "Hari Bela Negara diperingati setiap 19 Desember. Peristiwa sejarah yang melatarbelakanginya adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Pertempuran Surabaya pada 1945"
+   },
+   {
+    "kunci": "B",
+    "teks": "Serangan Umum 1 Maret 1949 di Yogyakarta"
+   },
+   {
+    "kunci": "C",
+    "teks": "pembentukan Pemerintahan Darurat Republik Indonesia (PDRI) pada 1948"
+   },
+   {
+    "kunci": "D",
+    "teks": "Konferensi Meja Bundar pada 1949"
+   },
+   {
+    "kunci": "E",
+    "teks": "Deklarasi Djuanda pada 1957"
+   }
+  ],
+  "pembahasan": "Saat Belanda melancarkan Agresi Militer II dan menduduki Yogyakarta pada 19 Desember 1948, Syafruddin Prawiranegara membentuk PDRI di Sumatra Barat agar pemerintahan Indonesia tetap berjalan. Peristiwa ini ditetapkan sebagai dasar Hari Bela Negara melalui Keputusan Presiden Nomor 28 Tahun 2006. Jawabannya C.\nA diperingati sebagai Hari Pahlawan (10 November). B terjadi setelah PDRI berdiri. D adalah perundingan pengakuan kedaulatan. E berkaitan dengan Hari Nusantara (13 Desember).\nCara cepat: 19 Desember 1948 = Agresi Militer II = PDRI = Hari Bela Negara.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "C",
+  "id": "twk-20261219-015"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Bela negara",
+  "subtopik": "Bela negara",
+  "tingkat": "sedang",
+  "teks": "Undang-Undang Nomor 23 Tahun 2019 menyebutkan nilai dasar bela negara. Berikut yang bukan termasuk nilai dasar bela negara adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Cinta tanah air"
+   },
+   {
+    "kunci": "B",
+    "teks": "Sadar berbangsa dan bernegara"
+   },
+   {
+    "kunci": "C",
+    "teks": "Setia pada Pancasila sebagai ideologi negara"
+   },
+   {
+    "kunci": "D",
+    "teks": "Kewajiban mengikuti dinas militer bagi setiap warga negara"
+   },
+   {
+    "kunci": "E",
+    "teks": "Rela berkorban untuk bangsa dan negara"
+   }
+  ],
+  "pembahasan": "Nilai dasar bela negara menurut UU Nomor 23 Tahun 2019 adalah cinta tanah air; sadar berbangsa dan bernegara; setia pada Pancasila sebagai ideologi negara; rela berkorban untuk bangsa dan negara; dan memiliki kemampuan awal bela negara. Kewajiban dinas militer bukan nilai dasar. Jawabannya D.\nBela negara tidak sama dengan wajib militer. Pelatihan dasar kemiliteran hanyalah salah satu bentuk keikutsertaan, di samping pendidikan kewarganegaraan dan pengabdian sesuai profesi.\nCara cepat: nilai dasar berupa sikap dan kemampuan, bukan kewajiban tertentu.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "D",
+  "id": "twk-20261219-016"
+ },
+ {
+  "subtes": "TWK",
+  "topik": "Bela negara",
+  "subtopik": "Bela negara",
+  "tingkat": "sulit",
+  "teks": "Pasal 30 ayat (2) UUD NRI Tahun 1945 mengatur sistem pertahanan dan keamanan rakyat semesta. Pernyataan yang sesuai dengan ketentuan tersebut adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rakyat menjadi kekuatan utama, sedangkan TNI dan Polri menjadi kekuatan pendukung"
+   },
+   {
+    "kunci": "B",
+    "teks": "TNI menjadi satu-satunya kekuatan pertahanan dan keamanan negara"
+   },
+   {
+    "kunci": "C",
+    "teks": "Pertahanan dan keamanan hanya menjadi tanggung jawab pemerintah pusat"
+   },
+   {
+    "kunci": "D",
+    "teks": "Polri menjadi kekuatan utama di bidang pertahanan, sedangkan TNI di bidang keamanan"
+   },
+   {
+    "kunci": "E",
+    "teks": "TNI dan Polri menjadi kekuatan utama, sedangkan rakyat menjadi kekuatan pendukung"
+   }
+  ],
+  "pembahasan": "Pasal 30 ayat (2) menyatakan usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung. Jawabannya E.\nA membalik peran. B dan C mengabaikan peran rakyat. D menukar tugas: TNI bertugas di bidang pertahanan, sedangkan Polri menjaga keamanan dan ketertiban masyarakat.\nCara cepat: kata \"semesta\" berarti melibatkan seluruh rakyat, tetapi kekuatan utamanya tetap TNI dan Polri.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "E",
+  "id": "twk-20261219-017"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "mudah",
+  "teks": "FOTOGRAFER : KAMERA = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Penulis : Buku"
+   },
+   {
+    "kunci": "B",
+    "teks": "Dokter : Stetoskop"
+   },
+   {
+    "kunci": "C",
+    "teks": "Petani : Sawah"
+   },
+   {
+    "kunci": "D",
+    "teks": "Guru : Murid"
+   },
+   {
+    "kunci": "E",
+    "teks": "Pilot : Bandara"
+   }
+  ],
+  "pembahasan": "Hubungannya: profesi dengan alat utama yang dipakai untuk bekerja. Fotografer bekerja dengan kamera, dan dokter memeriksa pasien dengan stetoskop. Jawabannya B.\nA memasangkan profesi dengan hasil kerjanya. C dan E memasangkan profesi dengan tempat kerjanya. D memasangkan profesi dengan orang yang dilayani.\nCara cepat: buat kalimat \"X bekerja menggunakan Y\", lalu uji ke setiap pilihan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "B",
+  "id": "tiu-20261219-001"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "mudah",
+  "teks": "HUJAN : BANJIR = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Banjir : Hujan"
+   },
+   {
+    "kunci": "B",
+    "teks": "Awan : Langit"
+   },
+   {
+    "kunci": "C",
+    "teks": "Kemarau : Kekeringan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Payung : Hujan"
+   },
+   {
+    "kunci": "E",
+    "teks": "Salju : Musim dingin"
+   }
+  ],
+  "pembahasan": "Hubungannya sebab-akibat: hujan yang berlebihan menyebabkan banjir. Kemarau yang panjang menyebabkan kekeringan. Jawabannya C.\nA membalik urutan sebab dan akibat. B menunjukkan letak. D menunjukkan alat pelindung. E menunjukkan waktu terjadinya, bukan akibat.\nCara cepat: perhatikan urutan. Kalau soal berbentuk sebab : akibat, pilihan yang urutannya terbalik pasti salah.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "C",
+  "id": "tiu-20261219-002"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "mudah",
+  "teks": "KOMPOR : DAPUR = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kapal : Nakhoda"
+   },
+   {
+    "kunci": "B",
+    "teks": "Pintu : Kunci"
+   },
+   {
+    "kunci": "C",
+    "teks": "Papan tulis : Kapur"
+   },
+   {
+    "kunci": "D",
+    "teks": "Ranjang : Kamar tidur"
+   },
+   {
+    "kunci": "E",
+    "teks": "Sendok : Garpu"
+   }
+  ],
+  "pembahasan": "Hubungannya: benda dengan ruangan tempat benda itu lazim berada. Kompor ada di dapur, dan ranjang ada di kamar tidur. Jawabannya D.\nA memasangkan kendaraan dengan pengemudinya. B dan C memasangkan dua benda yang dipakai bersama. E memasangkan dua alat makan yang setara.\nCara cepat: rumuskan \"X biasanya ada di Y\" dan cek pilihan satu per satu.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "D",
+  "id": "tiu-20261219-003"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "mudah",
+  "teks": "PANAS : DINGIN = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Cepat : Laju"
+   },
+   {
+    "kunci": "B",
+    "teks": "Manis : Gula"
+   },
+   {
+    "kunci": "C",
+    "teks": "Besar : Raksasa"
+   },
+   {
+    "kunci": "D",
+    "teks": "Terang : Lampu"
+   },
+   {
+    "kunci": "E",
+    "teks": "Tinggi : Rendah"
+   }
+  ],
+  "pembahasan": "Hubungannya antonim, yaitu dua kata yang maknanya berlawanan. Tinggi berlawanan dengan rendah. Jawabannya E.\nA berisi sinonim. C menunjukkan sifat dengan benda yang sangat memilikinya. B dan D memasangkan sifat dengan sumbernya.\nCara cepat: kalau pasangan soal adalah lawan kata, cari satu-satunya pilihan yang juga lawan kata.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "E",
+  "id": "tiu-20261219-004"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "sedang",
+  "teks": "BENIH : POHON = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Telur : Ayam"
+   },
+   {
+    "kunci": "B",
+    "teks": "Susu : Keju"
+   },
+   {
+    "kunci": "C",
+    "teks": "Kayu : Meja"
+   },
+   {
+    "kunci": "D",
+    "teks": "Daun : Ranting"
+   },
+   {
+    "kunci": "E",
+    "teks": "Air : Es"
+   }
+  ],
+  "pembahasan": "Hubungannya: tahap awal makhluk hidup yang tumbuh menjadi bentuk dewasanya. Benih tumbuh menjadi pohon, dan telur menetas lalu tumbuh menjadi ayam. Jawabannya A.\nB dan C adalah jebakan: kayu menjadi meja dan susu menjadi keju karena diolah manusia, bukan tumbuh sendiri. D menunjukkan bagian tanaman. E adalah perubahan wujud benda mati.\nCara cepat: bedakan \"tumbuh menjadi\" dengan \"diolah menjadi\". Keduanya sering dipasang berdampingan sebagai pengecoh.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "A",
+  "id": "tiu-20261219-005"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "sedang",
+  "teks": "SEMUT : SERANGGA = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kelelawar : Burung"
+   },
+   {
+    "kunci": "B",
+    "teks": "Paus : Mamalia"
+   },
+   {
+    "kunci": "C",
+    "teks": "Kuda : Delman"
+   },
+   {
+    "kunci": "D",
+    "teks": "Ikan : Air"
+   },
+   {
+    "kunci": "E",
+    "teks": "Elang : Terbang"
+   }
+  ],
+  "pembahasan": "Hubungannya: hewan dengan kelompok klasifikasinya. Semut termasuk serangga, dan paus termasuk mamalia karena menyusui anaknya. Jawabannya B.\nA adalah jebakan: kelelawar bisa terbang tetapi termasuk mamalia, bukan burung. C menunjukkan kegunaan hewan. D menunjukkan habitat. E menunjukkan kemampuan.\nCara cepat: untuk hubungan klasifikasi, pastikan pasangan pilihan benar secara ilmiah, bukan hanya mirip.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "B",
+  "id": "tiu-20261219-006"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "sedang",
+  "teks": "PENULIS : NASKAH = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Penonton : Film"
+   },
+   {
+    "kunci": "B",
+    "teks": "Tukang pos : Surat"
+   },
+   {
+    "kunci": "C",
+    "teks": "Komponis : Lagu"
+   },
+   {
+    "kunci": "D",
+    "teks": "Kurator : Lukisan"
+   },
+   {
+    "kunci": "E",
+    "teks": "Penyanyi : Panggung"
+   }
+  ],
+  "pembahasan": "Hubungannya: pencipta dengan karya yang ia ciptakan. Penulis menciptakan naskah, dan komponis menciptakan lagu. Jawabannya C.\nA memasangkan penikmat dengan karya. B memasangkan pengantar dengan barang yang diantar. D memasangkan perawat atau penata dengan karya orang lain. E memasangkan pelaku dengan tempat tampil.\nCara cepat: tanyakan \"siapa yang membuat?\". Hanya pilihan yang subjeknya menciptakan objeknya yang cocok.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "C",
+  "id": "tiu-20261219-007"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "sedang",
+  "teks": "HALAMAN : BUKU = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Kertas : Pensil"
+   },
+   {
+    "kunci": "B",
+    "teks": "Lemari : Baju"
+   },
+   {
+    "kunci": "C",
+    "teks": "Atap : Hujan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Anak tangga : Tangga"
+   },
+   {
+    "kunci": "E",
+    "teks": "Sapu : Lantai"
+   }
+  ],
+  "pembahasan": "Hubungannya: bagian yang berulang dengan keseluruhan yang tersusun darinya. Buku tersusun dari halaman-halaman, dan tangga tersusun dari anak-anak tangga. Jawabannya D.\nA memasangkan media dengan alat tulis. C memasangkan pelindung dengan hal yang ditangkalnya. B memasangkan wadah dengan isinya, kebalikan dari bagian dan keseluruhan. E memasangkan alat dengan sasarannya.\nCara cepat: rumuskan \"Y tersusun dari banyak X\". Lemari tidak tersusun dari baju, jadi B gugur.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "D",
+  "id": "tiu-20261219-008"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "sulit",
+  "teks": "HANGAT : PANAS = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Lari : Jalan"
+   },
+   {
+    "kunci": "B",
+    "teks": "Lapar : Kenyang"
+   },
+   {
+    "kunci": "C",
+    "teks": "Basah : Kering"
+   },
+   {
+    "kunci": "D",
+    "teks": "Gelap : Malam"
+   },
+   {
+    "kunci": "E",
+    "teks": "Sejuk : Dingin"
+   }
+  ],
+  "pembahasan": "Hubungannya: tingkat yang lebih rendah dengan tingkat yang lebih tinggi dari sifat yang sama. Hangat adalah panas tingkat ringan. Sejuk adalah dingin tingkat ringan. Jawabannya E.\nA adalah jebakan: lari dan jalan memang bertingkat, tetapi urutannya terbalik (yang lebih tinggi disebut lebih dulu). B dan C adalah antonim. D menunjukkan sifat dengan waktu yang memilikinya.\nCara cepat: pada analogi tingkatan, cek dua hal sekaligus, yaitu sifatnya sama dan arah urutannya sama.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "E",
+  "id": "tiu-20261219-009"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi",
+  "tingkat": "sulit",
+  "teks": "MERDU : SUARA = ... : ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Lezat : Rasa"
+   },
+   {
+    "kunci": "B",
+    "teks": "Indah : Pemandangan"
+   },
+   {
+    "kunci": "C",
+    "teks": "Harum : Bunga"
+   },
+   {
+    "kunci": "D",
+    "teks": "Tajam : Pisau"
+   },
+   {
+    "kunci": "E",
+    "teks": "Cepat : Mobil"
+   }
+  ],
+  "pembahasan": "Hubungannya: sifat baik dengan indra atau aspek yang dinilainya. Merdu adalah penilaian baik untuk suara, dan lezat adalah penilaian baik untuk rasa. Keduanya berpasangan dengan aspek, bukan dengan benda. Jawabannya A.\nB, C, D, dan E memasangkan sifat dengan benda yang memiliki sifat itu (bunga, pemandangan, pisau, mobil), bukan dengan aspek yang dinilai. Kalau soalnya MERDU : BURUNG, B atau C baru masuk akal.\nCara cepat: tentukan dulu apakah kata kedua berupa benda atau aspek. Pilihan yang jenis katanya tidak sama dengan soal bisa langsung dicoret.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "A",
+  "id": "tiu-20261219-010"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "tingkat": "mudah",
+  "teks": "Lima pegawai, yaitu Ani, Budi, Citra, Dedi, dan Eka, masing-masing mendapat giliran presentasi satu kali dari Senin sampai Jumat, satu orang setiap hari.\n• Dedi presentasi pada hari Rabu.\n• Eka presentasi tepat sehari setelah Citra.\n• Budi presentasi lebih awal daripada Citra.\n• Ani tidak presentasi pada hari Senin maupun Jumat.\nSiapakah yang presentasi pada hari Senin?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ani"
+   },
+   {
+    "kunci": "B",
+    "teks": "Budi"
+   },
+   {
+    "kunci": "C",
+    "teks": "Citra"
+   },
+   {
+    "kunci": "D",
+    "teks": "Dedi"
+   },
+   {
+    "kunci": "E",
+    "teks": "Eka"
+   }
+  ],
+  "pembahasan": "Ani tidak boleh Senin atau Jumat, dan Rabu milik Dedi, sehingga Ani hanya bisa Selasa atau Kamis.\nCitra dan Eka harus berurutan tanpa melewati Rabu, jadi pasangannya Senin–Selasa atau Kamis–Jumat. Citra tidak mungkin Senin karena Budi harus lebih awal daripada Citra. Maka Citra Kamis dan Eka Jumat.\nSisa hari Senin dan Selasa untuk Ani dan Budi. Ani tidak boleh Senin, sehingga Ani Selasa dan Budi Senin. Jawabannya B.\nCara cepat: tempatkan dulu yang pasti (Dedi), lalu pasangan yang harus berurutan, baru sisanya.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "B",
+  "id": "tiu-20261219-011"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "tingkat": "sedang",
+  "teks": "Lima peserta pelatihan memperoleh nilai yang berbeda-beda.\n• Nilai Indra lebih tinggi daripada Fajar.\n• Nilai Fajar lebih tinggi daripada Gita.\n• Nilai Hana paling rendah dibanding Gita.\n• Nilai Joko lebih rendah daripada Fajar tetapi lebih tinggi daripada Gita.\nSiapakah yang memperoleh nilai tertinggi ketiga?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Fajar"
+   },
+   {
+    "kunci": "B",
+    "teks": "Gita"
+   },
+   {
+    "kunci": "C",
+    "teks": "Joko"
+   },
+   {
+    "kunci": "D",
+    "teks": "Indra"
+   },
+   {
+    "kunci": "E",
+    "teks": "Hana"
+   }
+  ],
+  "pembahasan": "Susun dari yang tertinggi. Indra lebih tinggi daripada Fajar, dan Fajar lebih tinggi daripada Gita. Joko berada di antara Fajar dan Gita. Hana lebih rendah daripada Gita.\nUrutan lengkapnya: Indra, Fajar, Joko, Gita, Hana. Peringkat ketiga adalah Joko. Jawabannya C.\nCara cepat: tulis nama dalam satu garis dari tinggi ke rendah, lalu sisipkan setiap informasi \"di antara\" ke posisinya.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "C",
+  "id": "tiu-20261219-012"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "tingkat": "sedang",
+  "teks": "Enam orang, yaitu Kiki, Lala, Mira, Nina, Opi, dan Putri, duduk berjajar di kursi nomor 1 sampai 6 dari kiri ke kanan.\n• Kiki duduk di salah satu ujung.\n• Lala dan Mira duduk bersebelahan.\n• Nina dan Opi tidak duduk bersebelahan.\n• Putri duduk di kursi nomor 3.\n• Opi duduk di sebelah kanan Putri (nomor kursinya lebih besar).\n• Kiki duduk di sebelah kiri Nina (nomor kursinya lebih kecil).\nPernyataan berikut yang pasti benar adalah ...",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Opi duduk di kursi nomor 6"
+   },
+   {
+    "kunci": "B",
+    "teks": "Mira duduk bersebelahan dengan Putri"
+   },
+   {
+    "kunci": "C",
+    "teks": "Lala duduk di kursi nomor 4"
+   },
+   {
+    "kunci": "D",
+    "teks": "Nina duduk di kursi nomor 2"
+   },
+   {
+    "kunci": "E",
+    "teks": "Kiki duduk di kursi nomor 6"
+   }
+  ],
+  "pembahasan": "Kiki harus di ujung dan di kiri Nina. Kalau Kiki di kursi 6, tidak ada kursi di kanannya, jadi Kiki pasti di kursi 1.\nKursi yang tersisa adalah 2, 4, 5, dan 6 untuk Lala, Mira, Nina, dan Opi. Lala dan Mira harus bersebelahan, padahal kursi 2 diapit kursi 1 dan 3 yang sudah terisi. Jadi Lala dan Mira menempati 4–5 atau 5–6.\nOpi harus di kanan Putri, yaitu kursi 4, 5, atau 6. Satu-satunya orang yang bisa menempati kursi 2 adalah Nina, dan Nina di kursi 2 memang tidak bersebelahan dengan Opi.\nJadi Nina pasti di kursi 2. Jawabannya D.\nA dan C belum pasti karena Opi bisa di kursi 4 atau 6. B hanya benar jika Mira di kursi 4. E tidak mungkin.\nCara cepat: cari kursi yang hanya bisa diisi satu orang, biasanya kursi yang terjepit di antara kursi yang sudah terisi.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "D",
+  "id": "tiu-20261219-013"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "tingkat": "sulit",
+  "teks": "Enam pegawai, yaitu Rina, Sari, Tono, Umar, Vina, dan Wawan, dibagi ke dalam tiga tim (Merah, Hijau, dan Biru). Setiap tim berisi tepat dua orang.\n• Rina dan Sari tidak berada dalam tim yang sama.\n• Tono satu tim dengan Umar, kecuali Tono berada di tim Merah.\n• Vina tidak berada di tim Merah.\n• Wawan berada di tim Hijau.\n• Sari tidak berada di tim Biru.\nJika Rina berada di tim Merah, siapakah rekan satu tim Vina?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Rina"
+   },
+   {
+    "kunci": "B",
+    "teks": "Sari"
+   },
+   {
+    "kunci": "C",
+    "teks": "Tono"
+   },
+   {
+    "kunci": "D",
+    "teks": "Wawan"
+   },
+   {
+    "kunci": "E",
+    "teks": "Umar"
+   }
+  ],
+  "pembahasan": "Wawan pasti di tim Hijau. Rina di tim Merah, jadi Sari tidak boleh di Merah. Sari juga tidak boleh di Biru, sehingga Sari di tim Hijau bersama Wawan. Tim Hijau penuh.\nSisa tiga orang (Tono, Umar, Vina) mengisi satu tempat di Merah dan dua tempat di Biru. Vina tidak boleh di Merah, jadi Vina di Biru.\nSiapa yang menemani Rina di Merah? Kalau Umar, maka Tono di Biru tanpa Umar, dan itu melanggar syarat karena Tono hanya boleh berpisah dari Umar jika Tono di Merah. Jadi Tono di Merah dan Umar di Biru bersama Vina.\nRekan satu tim Vina adalah Umar. Jawabannya E.\nCara cepat: syarat \"kecuali\" seperti pada Tono paling mudah diuji dengan mencoba dua kemungkinan, lalu buang yang melanggar.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "E",
+  "id": "tiu-20261219-014"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Anti radikalisme",
+  "subtopik": "Anti radikalisme",
+  "tingkat": "mudah",
+  "teks": "Di grup percakapan alumni, seorang anggota membagikan video yang menghasut untuk membenci pemeluk agama tertentu dan mengajak menolak Pancasila. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut membagikan video itu ke grup lain agar orang tahu"
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengabaikannya karena bukan urusan saya"
+   },
+   {
+    "kunci": "C",
+    "teks": "Menegur pengirim dengan kata-kata kasar di grup"
+   },
+   {
+    "kunci": "D",
+    "teks": "Keluar dari grup tanpa berkata apa-apa"
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengingatkan dengan sopan bahwa konten itu menghasut, tidak ikut menyebarkannya, dan melaporkannya melalui kanal aduan konten resmi"
+   }
+  ],
+  "pembahasan": "Urutan skor: E (5) > D (4) > B (3) > C (2) > A (1).\nE (5) menolak menyebarkan, meluruskan dengan santun, dan memakai jalur pelaporan resmi.\nD (4) tidak ikut menyebarkan, tetapi membiarkan konten tetap beredar tanpa diluruskan.\nB (3) tidak ikut menyebarkan, tetapi abai terhadap hasutan yang bisa memengaruhi anggota lain.\nC (2) berniat meluruskan, tetapi caranya kasar dan bisa memicu pertengkaran.\nA (1) ikut menyebarkan konten yang menghasut.\nPola anti radikalisme: jangan ikut menyebarkan, luruskan dengan santun, dan laporkan melalui kanal resmi.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 3,
+   "C": 2,
+   "D": 4,
+   "E": 5
+  },
+  "id": "tkp-20261219-001"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Anti radikalisme",
+  "subtopik": "Anti radikalisme",
+  "tingkat": "sedang",
+  "teks": "Seorang rekan kerja mulai sering menyatakan bahwa pemerintahan yang sah harus diganti dengan sistem lain, dan ia mengajak Anda mengikuti kajian tertutup yang membahas hal itu. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak ajakan itu, mengajaknya berdiskusi tentang Pancasila sebagai kesepakatan bersama, dan melaporkan kepada atasan atau pihak berwenang bila ajakannya mengarah pada tindakan melawan negara"
+   },
+   {
+    "kunci": "B",
+    "teks": "Ikut hadir karena penasaran dengan isinya"
+   },
+   {
+    "kunci": "C",
+    "teks": "Menolak ajakan itu dan menjauhinya tanpa penjelasan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyebarkan cerita tentang rekan tersebut kepada pegawai lain"
+   },
+   {
+    "kunci": "E",
+    "teks": "Menolak ajakan itu dan menyampaikan pandangan saya bahwa Pancasila adalah dasar negara yang sudah final"
+   }
+  ],
+  "pembahasan": "Urutan skor: A (5) > E (4) > C (3) > D (2) > B (1).\nA (5) menolak, berdialog untuk meluruskan, dan tahu kapan harus melibatkan pihak berwenang.\nE (4) menolak dan menegaskan sikap, tetapi belum memikirkan langkah bila ajakannya berlanjut.\nC (3) tidak terlibat, tetapi tidak berusaha meluruskan rekan kerjanya.\nD (2) bukan penyelesaian dan bisa menjadi fitnah.\nB (1) membuka diri terhadap paham yang menolak dasar negara.\nPola: tolak ajakan yang menolak Pancasila, ajak berdialog, dan libatkan pihak berwenang bila mengarah pada tindakan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 5,
+   "B": 1,
+   "C": 3,
+   "D": 2,
+   "E": 4
+  },
+  "id": "tkp-20261219-002"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Anti radikalisme",
+  "subtopik": "Anti radikalisme",
+  "tingkat": "sedang",
+  "teks": "Anda menemukan akun media sosial anonim yang mengunggah ajakan melakukan kekerasan saat aksi unjuk rasa besok. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengomentari unggahan itu untuk mendebat pemiliknya"
+   },
+   {
+    "kunci": "B",
+    "teks": "Melaporkan akun dan unggahan tersebut melalui fitur pelaporan platform serta kanal aduan resmi pemerintah atau kepolisian"
+   },
+   {
+    "kunci": "C",
+    "teks": "Menyimpan tangkapan layar untuk bahan cerita kepada teman"
+   },
+   {
+    "kunci": "D",
+    "teks": "Membagikan unggahan itu dengan keterangan \"hati-hati\" agar orang waspada"
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengabaikannya karena mungkin hanya lelucon"
+   }
+  ],
+  "pembahasan": "Urutan skor: B (5) > A (4) > C (3) > D (2) > E (1).\nB (5) melapor cepat melalui jalur resmi tanpa ikut menyebarkan.\nA (4) peduli, tetapi berdebat dengan akun anonim tidak menghentikan ajakan itu dan justru menaikkan jangkauannya.\nC (3) tidak menyebarkan secara luas, tetapi tidak mengambil tindakan pencegahan.\nD (2) berniat baik, tetapi tetap memperluas sebaran ajakan kekerasan.\nE (1) meremehkan ancaman kekerasan yang nyata.\nPola: ancaman kekerasan dilaporkan ke kanal resmi, bukan disebarkan atau didebat.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 4,
+   "B": 5,
+   "C": 3,
+   "D": 2,
+   "E": 1
+  },
+  "id": "tkp-20261219-003"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Anti radikalisme",
+  "subtopik": "Anti radikalisme",
+  "tingkat": "sedang",
+  "teks": "Saat mengajar di kegiatan remaja masjid atau gereja di lingkungan Anda, seorang peserta bertanya mengapa negara tidak memakai hukum agama tertentu saja. Bagaimana Anda menanggapinya?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menyuruhnya diam karena pertanyaan itu berbahaya"
+   },
+   {
+    "kunci": "B",
+    "teks": "Membenarkan pertanyaannya agar peserta senang"
+   },
+   {
+    "kunci": "C",
+    "teks": "Menjawab bahwa itu pertanyaan bagus, lalu menjelaskan bahwa Pancasila adalah kesepakatan para pendiri bangsa dari berbagai latar belakang agar semua warga terlindungi, termasuk dalam menjalankan agamanya"
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengalihkan ke topik lain"
+   },
+   {
+    "kunci": "E",
+    "teks": "Menjelaskan bahwa aturan negara berlaku untuk semua warga, tanpa membahas lebih jauh"
+   }
+  ],
+  "pembahasan": "Urutan skor: C (5) > E (4) > D (3) > A (2) > B (1).\nC (5) menghargai rasa ingin tahu, lalu menjelaskan dasar kesepakatan kebangsaan dengan cara yang mudah diterima.\nE (4) jawabannya benar, tetapi terlalu singkat sehingga peserta belum memahami alasannya.\nD (3) menghindari konflik, tetapi melewatkan kesempatan meluruskan pemahaman.\nA (2) mematikan dialog sehingga peserta bisa mencari jawaban dari sumber yang keliru.\nB (1) membenarkan pandangan yang bertentangan dengan dasar negara.\nPola: tanggapi pertanyaan kritis dengan dialog yang menjelaskan nilai Pancasila, bukan dengan larangan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 2,
+   "B": 1,
+   "C": 5,
+   "D": 3,
+   "E": 4
+  },
+  "id": "tkp-20261219-004"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Anti radikalisme",
+  "subtopik": "Anti radikalisme",
+  "tingkat": "sulit",
+  "teks": "Anda menjadi panitia seminar kantor. Seorang pembicara yang diusulkan ternyata pernah menyampaikan ceramah yang merendahkan kelompok agama lain dan menolak demokrasi. Panitia lain menganggapnya populer sehingga acara akan ramai. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menyetujui karena popularitas pembicara penting untuk acara"
+   },
+   {
+    "kunci": "B",
+    "teks": "Menyetujui, tetapi meminta pembicara tidak membahas agama"
+   },
+   {
+    "kunci": "C",
+    "teks": "Mundur dari kepanitiaan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyampaikan rekam jejak pembicara kepada panitia dan mengusulkan pembicara lain yang kompeten dan sejalan dengan nilai kebangsaan"
+   },
+   {
+    "kunci": "E",
+    "teks": "Diam saja dan menyerahkan keputusan kepada ketua panitia"
+   }
+  ],
+  "pembahasan": "Urutan skor: D (5) > B (4) > E (3) > C (2) > A (1).\nD (5) mencegah panggung bagi paham intoleran sambil tetap menawarkan solusi agar acara berjalan.\nB (4) mencoba membatasi risiko, tetapi tetap memberi panggung kepada tokoh yang intoleran.\nE (3) tidak menolak, tetapi melewatkan kesempatan memberi informasi penting.\nC (2) menghindar tanpa memperbaiki keputusan panitia.\nA (1) mengutamakan popularitas di atas nilai kebangsaan.\nPola: tolak memberi ruang bagi intoleransi dengan cara yang solutif, bukan sekadar menghindar.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 4,
+   "C": 2,
+   "D": 5,
+   "E": 3
+  },
+  "id": "tkp-20261219-005"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Anti radikalisme",
+  "subtopik": "Anti radikalisme",
+  "tingkat": "mudah",
+  "teks": "Tetangga Anda yang baru pindah berbeda agama dan suku dengan kebanyakan warga. Beberapa warga mengusulkan agar ia tidak diundang ke kegiatan kampung. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Setuju agar suasana kampung tetap sama"
+   },
+   {
+    "kunci": "B",
+    "teks": "Diam saja mengikuti suara terbanyak"
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengundangnya, tetapi menyerahkan sepenuhnya kepada warga lain untuk menyambutnya"
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengundangnya secara diam-diam tanpa memberi tahu warga"
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengusulkan agar ia tetap diundang dan mengajaknya berkenalan dengan warga lain"
+   }
+  ],
+  "pembahasan": "Urutan skor: E (5) > C (4) > D (3) > B (2) > A (1).\nE (5) menolak diskriminasi dan aktif membangun penerimaan di lingkungan.\nC (4) tidak diskriminatif, tetapi kurang berupaya merangkul.\nD (3) beritikad baik, tetapi tidak menyelesaikan sikap diskriminatif warga.\nB (2) membiarkan diskriminasi terjadi.\nA (1) ikut mendukung pengucilan berdasarkan perbedaan.\nPola: tolak pengucilan atas dasar suku dan agama, dan rangkul secara aktif.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 2,
+   "C": 4,
+   "D": 3,
+   "E": 5
+  },
+  "id": "tkp-20261219-006"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Adaptasi teknologi informasi dan komunikasi",
+  "subtopik": "Adaptasi teknologi informasi dan komunikasi",
+  "tingkat": "mudah",
+  "teks": "Kantor Anda mulai memakai aplikasi tanda tangan elektronik untuk surat dinas. Anda belum pernah memakainya. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mempelajari panduan resmi, mengikuti pelatihan yang tersedia, dan mulai menggunakannya untuk surat dinas"
+   },
+   {
+    "kunci": "B",
+    "teks": "Meminta rekan memakaikan akun saya untuk menandatangani"
+   },
+   {
+    "kunci": "C",
+    "teks": "Tetap memakai tanda tangan basah karena lebih terbiasa"
+   },
+   {
+    "kunci": "D",
+    "teks": "Menunggu sampai semua rekan lain lancar menggunakannya"
+   },
+   {
+    "kunci": "E",
+    "teks": "Mencoba sendiri tanpa membaca panduan"
+   }
+  ],
+  "pembahasan": "Urutan skor: A (5) > E (4) > D (3) > C (2) > B (1).\nA (5) mau belajar dengan cara yang benar dan segera menerapkannya.\nE (4) mau mencoba, tetapi berisiko salah karena tidak membaca panduan.\nD (3) tidak menolak, tetapi pasif dan memperlambat perubahan.\nC (2) menolak beradaptasi dengan kebijakan kantor.\nB (1) melanggar keamanan karena akun tanda tangan elektronik bersifat pribadi.\nPola adaptasi TIK: terbuka pada teknologi baru, belajar dari sumber resmi, dan langsung menerapkannya.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 5,
+   "B": 1,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "id": "tkp-20261219-007"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Adaptasi teknologi informasi dan komunikasi",
+  "subtopik": "Adaptasi teknologi informasi dan komunikasi",
+  "tingkat": "sedang",
+  "teks": "Anda menerima surel yang tampak berasal dari bagian TI kantor dan meminta Anda memasukkan kata sandi melalui tautan dalam waktu satu jam agar akun tidak diblokir. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Segera mengikuti tautan agar akun tidak diblokir"
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak membuka tautan, memeriksa alamat pengirim, dan melaporkannya ke bagian TI melalui kontak resmi"
+   },
+   {
+    "kunci": "C",
+    "teks": "Membalas surel tersebut untuk menanyakan kebenarannya"
+   },
+   {
+    "kunci": "D",
+    "teks": "Menghapus surel itu tanpa memberi tahu siapa pun"
+   },
+   {
+    "kunci": "E",
+    "teks": "Meneruskan surel itu ke rekan-rekan untuk menanyakan pendapat mereka"
+   }
+  ],
+  "pembahasan": "Urutan skor: B (5) > D (4) > C (3) > E (2) > A (1).\nB (5) mengenali ciri phishing, tidak mengklik, dan melaporkan agar rekan lain terlindungi.\nD (4) aman bagi diri sendiri, tetapi rekan lain bisa menjadi korban karena tidak ada laporan.\nC (3) berhati-hati, tetapi membalas surel palsu bisa memberi tahu penipu bahwa alamat aktif.\nE (2) berniat bertanya, tetapi menyebarkan tautan berbahaya ke lebih banyak orang.\nA (1) menyerahkan kata sandi kepada pihak yang belum jelas.\nPola: curigai permintaan kata sandi yang mendesak, jangan mengklik, dan laporkan melalui jalur resmi.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 5,
+   "C": 3,
+   "D": 4,
+   "E": 2
+  },
+  "id": "tkp-20261219-008"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Adaptasi teknologi informasi dan komunikasi",
+  "subtopik": "Adaptasi teknologi informasi dan komunikasi",
+  "tingkat": "sedang",
+  "teks": "Atasan meminta Anda merekap data permohonan warga yang selama ini dicatat manual di buku. Waktu yang diberikan cukup singkat. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengetik ulang semua data apa adanya tanpa merapikan"
+   },
+   {
+    "kunci": "B",
+    "teks": "Meminta perpanjangan waktu karena pekerjaan manual memang lama"
+   },
+   {
+    "kunci": "C",
+    "teks": "Menyusun format lembar kerja dengan kolom yang rapi, memasukkan data, lalu memakai fitur penyaringan dan rumus agar rekap cepat dan bisa dipakai lagi"
+   },
+   {
+    "kunci": "D",
+    "teks": "Membagi pekerjaan ke rekan tanpa format yang sama"
+   },
+   {
+    "kunci": "E",
+    "teks": "Menyusun lembar kerja rapi, tetapi menghitung rekapnya secara manual"
+   }
+  ],
+  "pembahasan": "Urutan skor: C (5) > E (4) > A (3) > B (2) > D (1).\nC (5) memanfaatkan teknologi untuk menyelesaikan tugas lebih cepat dan menghasilkan data yang bisa dipakai lagi.\nE (4) sudah memakai teknologi, tetapi belum maksimal sehingga rawan salah hitung.\nA (3) menyelesaikan tugas, tetapi hasilnya sulit diolah.\nB (2) tidak mencari cara kerja yang lebih efisien.\nD (1) berniat cepat, tetapi hasilnya tidak seragam dan sulit digabungkan.\nPola: gunakan teknologi untuk efisiensi dan hasil yang rapi, bukan sekadar memindahkan pekerjaan manual.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 3,
+   "B": 2,
+   "C": 5,
+   "D": 1,
+   "E": 4
+  },
+  "id": "tkp-20261219-009"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Adaptasi teknologi informasi dan komunikasi",
+  "subtopik": "Adaptasi teknologi informasi dan komunikasi",
+  "tingkat": "sulit",
+  "teks": "Anda ingin memakai aplikasi kecerdasan buatan untuk meringkas laporan kantor. Laporan itu memuat data pribadi warga. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Memasukkan laporan apa adanya agar ringkasannya lengkap"
+   },
+   {
+    "kunci": "B",
+    "teks": "Tidak memakai aplikasi itu sama sekali karena teknologi baru selalu berisiko"
+   },
+   {
+    "kunci": "C",
+    "teks": "Memakai aplikasi itu setelah menghapus nama warga saja"
+   },
+   {
+    "kunci": "D",
+    "teks": "Memeriksa kebijakan kantor tentang penggunaan aplikasi tersebut, memakai layanan yang disetujui kantor, dan menghapus atau menyamarkan data pribadi sebelum diproses"
+   },
+   {
+    "kunci": "E",
+    "teks": "Meminta rekan yang lebih paham teknologi untuk mengerjakannya"
+   }
+  ],
+  "pembahasan": "Urutan skor: D (5) > C (4) > E (3) > B (2) > A (1).\nD (5) memanfaatkan teknologi sambil mematuhi aturan dan melindungi data pribadi.\nC (4) menyadari risiko, tetapi data lain seperti NIK atau alamat masih bisa bocor.\nE (3) tidak membocorkan data, tetapi tidak belajar dan memindahkan tanggung jawab.\nB (2) aman, tetapi menutup diri dari manfaat teknologi.\nA (1) berisiko membocorkan data pribadi warga.\nPola: adopsi teknologi baru dengan tetap mematuhi kebijakan dan melindungi data pribadi.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 2,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  },
+  "id": "tkp-20261219-010"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Adaptasi teknologi informasi dan komunikasi",
+  "subtopik": "Adaptasi teknologi informasi dan komunikasi",
+  "tingkat": "mudah",
+  "teks": "Rapat koordinasi dengan kantor wilayah kini dilakukan melalui konferensi video. Beberapa rekan senior kesulitan bergabung. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membiarkan mereka mencari tahu sendiri"
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengirimkan tautan panduan dari internet tanpa penjelasan"
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengusulkan agar rapat kembali dilakukan tatap muka"
+   },
+   {
+    "kunci": "D",
+    "teks": "Menggantikan mereka hadir di rapat"
+   },
+   {
+    "kunci": "E",
+    "teks": "Menawarkan bantuan, membuat panduan singkat langkah bergabung, dan membantu mereka mencoba sebelum rapat dimulai"
+   }
+  ],
+  "pembahasan": "Urutan skor: E (5) > B (4) > D (3) > C (2) > A (1).\nE (5) membantu rekan beradaptasi sekaligus memastikan rapat berjalan lancar.\nB (4) membantu, tetapi belum tentu sesuai kebutuhan rekan senior.\nD (3) menyelesaikan masalah sesaat, tetapi rekan tidak belajar dan tidak hadir langsung.\nC (2) menolak perubahan cara kerja.\nA (1) tidak peduli terhadap kesulitan rekan kerja.\nPola: bantu rekan beradaptasi dengan teknologi agar kerja tim tetap berjalan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 4,
+   "C": 2,
+   "D": 3,
+   "E": 5
+  },
+  "id": "tkp-20261219-011"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Sosial budaya",
+  "subtopik": "Sosial budaya",
+  "tingkat": "mudah",
+  "teks": "Anda baru ditempatkan di kantor yang sebagian besar pegawainya berasal dari daerah dengan kebiasaan berbeda dari daerah asal Anda. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mempelajari kebiasaan setempat, menyesuaikan diri, dan tetap terbuka berbagi tentang budaya asal saya"
+   },
+   {
+    "kunci": "B",
+    "teks": "Tetap bersikap seperti biasa tanpa memedulikan kebiasaan setempat"
+   },
+   {
+    "kunci": "C",
+    "teks": "Lebih banyak bergaul dengan pegawai yang berasal dari daerah yang sama dengan saya"
+   },
+   {
+    "kunci": "D",
+    "teks": "Meminta rekan menyesuaikan diri dengan kebiasaan saya"
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengamati dulu dan menyesuaikan diri jika diminta"
+   }
+  ],
+  "pembahasan": "Urutan skor: A (5) > E (4) > B (3) > C (2) > D (1).\nA (5) beradaptasi secara aktif sambil membangun pertukaran budaya yang setara.\nE (4) mau menyesuaikan diri, tetapi pasif.\nB (3) tidak memusuhi, tetapi kurang peka terhadap lingkungan baru.\nC (2) membentuk kelompok eksklusif.\nD (1) memaksakan budaya sendiri kepada orang lain.\nPola sosial budaya: aktif beradaptasi, menghormati budaya setempat, dan terbuka berbagi.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 5,
+   "B": 3,
+   "C": 2,
+   "D": 1,
+   "E": 4
+  },
+  "id": "tkp-20261219-012"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Sosial budaya",
+  "subtopik": "Sosial budaya",
+  "tingkat": "sedang",
+  "teks": "Dalam rapat, seorang rekan melontarkan candaan yang merendahkan logat daerah rekan lain. Beberapa peserta tertawa, sedangkan rekan yang dijadikan bahan candaan terlihat tidak nyaman. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut tertawa agar suasana tetap cair"
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengalihkan pembicaraan kembali ke agenda rapat, lalu setelah rapat mengingatkan rekan yang bercanda secara pribadi dan menanyakan keadaan rekan yang tersinggung"
+   },
+   {
+    "kunci": "C",
+    "teks": "Diam saja karena hanya candaan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Langsung menegur rekan yang bercanda dengan keras di depan peserta rapat"
+   },
+   {
+    "kunci": "E",
+    "teks": "Menghibur rekan yang tersinggung setelah rapat"
+   }
+  ],
+  "pembahasan": "Urutan skor: B (5) > E (4) > D (3) > C (2) > A (1).\nB (5) menghentikan candaan dengan bijak, menegur secara pribadi, dan peduli pada rekan yang dirugikan.\nE (4) peduli pada korban, tetapi tidak mencegah candaan serupa terulang.\nD (3) membela korban, tetapi caranya mempermalukan rekan dan bisa memperkeruh suasana.\nC (2) membiarkan perilaku merendahkan.\nA (1) ikut merendahkan rekan kerja.\nPola: hentikan candaan yang merendahkan identitas, tegur secara pribadi, dan perhatikan pihak yang dirugikan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "id": "tkp-20261219-013"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Sosial budaya",
+  "subtopik": "Sosial budaya",
+  "tingkat": "sedang",
+  "teks": "Anda memimpin tim yang anggotanya berbeda usia. Anggota muda ingin semua koordinasi lewat aplikasi pesan, sedangkan anggota senior lebih suka rapat tatap muka. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengikuti keinginan anggota muda karena lebih praktis"
+   },
+   {
+    "kunci": "B",
+    "teks": "Mengikuti keinginan anggota senior karena lebih berpengalaman"
+   },
+   {
+    "kunci": "C",
+    "teks": "Mengajak tim menyepakati pola gabungan, misalnya rapat tatap muka berkala untuk keputusan penting dan aplikasi pesan untuk koordinasi harian"
+   },
+   {
+    "kunci": "D",
+    "teks": "Membiarkan setiap anggota memakai cara masing-masing"
+   },
+   {
+    "kunci": "E",
+    "teks": "Memutuskan sendiri cara koordinasi tanpa bertanya"
+   }
+  ],
+  "pembahasan": "Urutan skor: C (5) > E (4) > B (3) > A (2) > D (1).\nC (5) menjembatani perbedaan dengan kesepakatan yang menampung kebutuhan semua pihak.\nE (4) memberi kepastian, tetapi tidak melibatkan tim sehingga bisa memicu ketidakpuasan.\nB (3) menghormati senioritas, tetapi mengabaikan kebutuhan anggota muda.\nA (2) praktis, tetapi mengabaikan kebutuhan anggota senior.\nD (1) membuat koordinasi kacau.\nPola: kelola perbedaan generasi dengan musyawarah dan solusi yang menampung semua pihak.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 2,
+   "B": 3,
+   "C": 5,
+   "D": 1,
+   "E": 4
+  },
+  "id": "tkp-20261219-014"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Sosial budaya",
+  "subtopik": "Sosial budaya",
+  "tingkat": "sedang",
+  "teks": "Saat bertugas di desa, warga mengundang Anda mengikuti upacara adat syukuran panen. Anda tidak mengenal tata caranya. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak karena tidak paham tata caranya"
+   },
+   {
+    "kunci": "B",
+    "teks": "Hadir dan mengikuti semua kegiatan tanpa bertanya"
+   },
+   {
+    "kunci": "C",
+    "teks": "Hadir sebentar untuk formalitas lalu pulang"
+   },
+   {
+    "kunci": "D",
+    "teks": "Hadir, bertanya kepada tokoh masyarakat tentang tata cara yang pantas, dan menghormati jalannya upacara sesuai batas keyakinan saya"
+   },
+   {
+    "kunci": "E",
+    "teks": "Datang dan mendokumentasikan upacara untuk media sosial tanpa izin"
+   }
+  ],
+  "pembahasan": "Urutan skor: D (5) > B (4) > C (3) > A (2) > E (1).\nD (5) menghormati undangan dan adat setempat dengan cara yang pantas.\nB (4) menghargai undangan, tetapi bisa melakukan hal yang tidak pantas karena tidak bertanya.\nC (3) hadir, tetapi kurang menunjukkan penghargaan.\nA (2) menolak kesempatan membangun kedekatan dengan warga.\nE (1) tidak menghormati privasi dan kesakralan upacara.\nPola: hormati adat setempat, tanyakan tata cara kepada tokoh masyarakat, dan ikuti dengan pantas.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 2,
+   "B": 4,
+   "C": 3,
+   "D": 5,
+   "E": 1
+  },
+  "id": "tkp-20261219-015"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Sosial budaya",
+  "subtopik": "Sosial budaya",
+  "tingkat": "sulit",
+  "teks": "Dua kelompok warga di wilayah kerja Anda berselisih soal penggunaan balai desa untuk kegiatan budaya mereka di hari yang sama. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Memberikan balai kepada kelompok yang lebih banyak anggotanya"
+   },
+   {
+    "kunci": "B",
+    "teks": "Memberikan balai kepada kelompok yang lebih dulu mendaftar tanpa berdialog"
+   },
+   {
+    "kunci": "C",
+    "teks": "Membatalkan kedua kegiatan agar tidak terjadi keributan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyerahkan masalah kepada kepala desa tanpa ikut terlibat"
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengundang perwakilan kedua kelompok untuk bermusyawarah, mendengar kebutuhan masing-masing, lalu mencari jalan tengah seperti pembagian waktu atau tempat alternatif"
+   }
+  ],
+  "pembahasan": "Urutan skor: E (5) > B (4) > D (3) > A (2) > C (1).\nE (5) menyelesaikan konflik secara adil melalui dialog dan solusi bersama.\nB (4) memakai aturan yang jelas, tetapi tidak mencari solusi bagi pihak lain.\nD (3) memakai jalur pimpinan, tetapi melepaskan tanggung jawab.\nA (2) tidak adil bagi kelompok yang lebih kecil.\nC (1) menghindari konflik dengan merugikan semua pihak.\nPola: selesaikan perbedaan antarkelompok dengan musyawarah dan solusi yang adil.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 2,
+   "B": 4,
+   "C": 1,
+   "D": 3,
+   "E": 5
+  },
+  "id": "tkp-20261219-016"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Sosial budaya",
+  "subtopik": "Sosial budaya",
+  "tingkat": "mudah",
+  "teks": "Rekan kerja Anda yang penyandang disabilitas netra kesulitan membaca dokumen rapat yang hanya dibagikan dalam bentuk cetak. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengusulkan kepada panitia agar dokumen juga dibagikan dalam format digital yang bisa dibaca aplikasi pembaca layar, dan membantunya sementara itu"
+   },
+   {
+    "kunci": "B",
+    "teks": "Membacakan isinya setiap kali ia meminta"
+   },
+   {
+    "kunci": "C",
+    "teks": "Menganggap itu urusan pribadinya"
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyarankannya agar tidak mengikuti rapat"
+   },
+   {
+    "kunci": "E",
+    "teks": "Meminta rekan lain membantunya"
+   }
+  ],
+  "pembahasan": "Urutan skor: A (5) > B (4) > E (3) > C (2) > D (1).\nA (5) membantu sekaligus memperbaiki sistem agar lebih inklusif.\nB (4) membantu dengan tulus, tetapi tidak menyelesaikan akar masalah.\nE (3) peduli, tetapi melempar tanggung jawab.\nC (2) tidak peduli terhadap rekan kerja.\nD (1) mendiskriminasi rekan kerja.\nPola: hargai keberagaman kemampuan dan dorong cara kerja yang inklusif.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 5,
+   "B": 4,
+   "C": 2,
+   "D": 1,
+   "E": 3
+  },
+  "id": "tkp-20261219-017"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Pelayanan publik",
+  "subtopik": "Pelayanan publik",
+  "tingkat": "mudah",
+  "teks": "Seorang warga mengeluh karena sudah dua kali datang tetapi berkasnya belum selesai. Ternyata berkas itu tertahan di bagian lain. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Mengatakan bahwa itu kesalahan bagian lain"
+   },
+   {
+    "kunci": "B",
+    "teks": "Meminta maaf, menghubungi bagian terkait untuk memastikan status berkas, dan memberi kepastian waktu kepada warga"
+   },
+   {
+    "kunci": "C",
+    "teks": "Meminta warga datang lagi minggu depan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Meminta maaf dan meminta warga menunggu kabar"
+   },
+   {
+    "kunci": "E",
+    "teks": "Memberikan nomor telepon bagian lain agar warga menanyakan sendiri"
+   }
+  ],
+  "pembahasan": "Urutan skor: B (5) > D (4) > E (3) > C (2) > A (1).\nB (5) bertanggung jawab atas layanan, menindaklanjuti, dan memberi kepastian.\nD (4) sopan, tetapi tidak memberi kepastian.\nE (3) memberi jalan, tetapi memindahkan beban ke warga.\nC (2) tidak memberi solusi dan menambah beban warga.\nA (1) menyalahkan pihak lain di depan warga.\nPola: ambil tanggung jawab atas layanan, tindak lanjuti, dan beri kepastian.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 5,
+   "C": 2,
+   "D": 4,
+   "E": 3
+  },
+  "id": "tkp-20261219-018"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Pelayanan publik",
+  "subtopik": "Pelayanan publik",
+  "tingkat": "sedang",
+  "teks": "Menjelang jam tutup layanan, masih ada beberapa warga yang mengantre. Rekan Anda mengajak segera menutup loket. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Ikut menutup loket tepat waktu"
+   },
+   {
+    "kunci": "B",
+    "teks": "Melayani semua warga yang datang, termasuk setelah jam tutup"
+   },
+   {
+    "kunci": "C",
+    "teks": "Melayani warga yang sudah mengambil nomor antrean sesuai ketentuan kantor, dan memberi informasi jam layanan kepada warga yang datang setelah loket ditutup"
+   },
+   {
+    "kunci": "D",
+    "teks": "Meminta warga datang besok tanpa penjelasan"
+   },
+   {
+    "kunci": "E",
+    "teks": "Melayani warga yang dikenal saja"
+   }
+  ],
+  "pembahasan": "Urutan skor: C (5) > B (4) > A (3) > D (2) > E (1).\nC (5) tetap melayani warga yang sudah antre sesuai ketentuan dan memberi informasi yang jelas.\nB (4) sangat melayani, tetapi tidak sesuai ketentuan dan tidak berkelanjutan.\nA (3) patuh jam kerja, tetapi mengabaikan warga yang sudah antre.\nD (2) menolak tanpa penjelasan.\nE (1) diskriminatif dan tidak adil.\nPola: layani sesuai ketentuan, adil bagi semua warga, dan beri informasi yang jelas.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 3,
+   "B": 4,
+   "C": 5,
+   "D": 2,
+   "E": 1
+  },
+  "id": "tkp-20261219-019"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Pelayanan publik",
+  "subtopik": "Pelayanan publik",
+  "tingkat": "sedang",
+  "teks": "Anda menerima banyak pertanyaan berulang dari warga tentang syarat pengurusan suatu dokumen. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menjawab satu per satu seperti biasa"
+   },
+   {
+    "kunci": "B",
+    "teks": "Membuat catatan syarat untuk diri sendiri agar menjawab lebih cepat"
+   },
+   {
+    "kunci": "C",
+    "teks": "Meminta warga membaca aturan sendiri"
+   },
+   {
+    "kunci": "D",
+    "teks": "Mengusulkan pembuatan informasi syarat yang jelas di papan pengumuman, laman, dan media sosial kantor, serta menyiapkan daftar tanya jawab"
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengarahkan warga bertanya ke petugas lain"
+   }
+  ],
+  "pembahasan": "Urutan skor: D (5) > B (4) > A (3) > C (2) > E (1).\nD (5) memperbaiki layanan secara sistematis sehingga warga mendapat informasi lebih mudah.\nB (4) meningkatkan kecepatan, tetapi hanya untuk diri sendiri.\nA (3) tetap melayani, tetapi tidak ada perbaikan.\nC (2) tidak membantu warga yang belum paham.\nE (1) melempar tanggung jawab.\nPola: tangkap masalah berulang sebagai peluang memperbaiki sistem layanan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 3,
+   "B": 4,
+   "C": 2,
+   "D": 5,
+   "E": 1
+  },
+  "id": "tkp-20261219-020"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Pelayanan publik",
+  "subtopik": "Pelayanan publik",
+  "tingkat": "sulit",
+  "teks": "Seorang warga marah dan berteriak di loket karena aplikasi layanan daring mengalami gangguan sehingga ia harus datang langsung. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membalas dengan nada tinggi agar ia tenang"
+   },
+   {
+    "kunci": "B",
+    "teks": "Menjelaskan bahwa gangguan aplikasi bukan tanggung jawab saya"
+   },
+   {
+    "kunci": "C",
+    "teks": "Memanggil petugas keamanan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Tetap tenang dan melayani permohonannya tanpa menanggapi keluhannya"
+   },
+   {
+    "kunci": "E",
+    "teks": "Tetap tenang, mendengarkan keluhannya, meminta maaf atas ketidaknyamanan, melayani permohonannya secara langsung, dan melaporkan gangguan aplikasi ke unit terkait"
+   }
+  ],
+  "pembahasan": "Urutan skor: E (5) > D (4) > C (3) > B (2) > A (1).\nE (5) meredakan emosi warga, menyelesaikan layanan, dan menindaklanjuti akar masalah.\nD (4) menyelesaikan layanan, tetapi mengabaikan keluhan warga.\nC (3) bisa diperlukan bila ada ancaman, tetapi terlalu cepat menjadi pilihan pertama.\nB (2) tidak empati dan melempar tanggung jawab.\nA (1) memperkeruh suasana.\nPola: tetap tenang, dengarkan, selesaikan layanan, dan tindak lanjuti penyebab masalah.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 1,
+   "B": 2,
+   "C": 3,
+   "D": 4,
+   "E": 5
+  },
+  "id": "tkp-20261219-021"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Pelayanan publik",
+  "subtopik": "Pelayanan publik",
+  "tingkat": "sedang",
+  "teks": "Seorang pejabat daerah datang dan meminta berkas kerabatnya diproses lebih dulu daripada warga lain yang sudah antre. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Menolak dengan sopan, menjelaskan bahwa semua berkas diproses sesuai urutan, dan memberi informasi perkiraan waktu selesai"
+   },
+   {
+    "kunci": "B",
+    "teks": "Mendahulukan karena ia pejabat"
+   },
+   {
+    "kunci": "C",
+    "teks": "Mendahulukan diam-diam agar warga lain tidak tahu"
+   },
+   {
+    "kunci": "D",
+    "teks": "Menyerahkan keputusan kepada atasan"
+   },
+   {
+    "kunci": "E",
+    "teks": "Menolak dengan menyindir pejabat tersebut"
+   }
+  ],
+  "pembahasan": "Urutan skor: A (5) > D (4) > E (3) > B (2) > C (1).\nA (5) menjaga keadilan layanan dengan cara yang sopan dan tetap memberi informasi.\nD (4) tidak langsung melanggar, tetapi menghindari tanggung jawab menjaga aturan.\nE (3) menegakkan aturan, tetapi tidak sopan.\nB (2) melanggar prinsip pelayanan yang setara.\nC (1) melanggar aturan dan menutupinya.\nPola: perlakukan semua pemohon setara tanpa memandang jabatan, dan tolak dengan sopan.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 5,
+   "B": 2,
+   "C": 1,
+   "D": 4,
+   "E": 3
+  },
+  "id": "tkp-20261219-022"
+ },
+ {
+  "subtes": "TKP",
+  "topik": "Pelayanan publik",
+  "subtopik": "Pelayanan publik",
+  "tingkat": "mudah",
+  "teks": "Warga meminta Anda menjelaskan alur pengaduan karena merasa dirugikan oleh layanan kantor Anda sendiri. Apa yang Anda lakukan?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "Membujuk warga agar tidak mengadu"
+   },
+   {
+    "kunci": "B",
+    "teks": "Menjelaskan alur pengaduan resmi dengan jelas dan membantu warga menyampaikan pengaduannya"
+   },
+   {
+    "kunci": "C",
+    "teks": "Memberikan alamat kanal pengaduan tanpa penjelasan"
+   },
+   {
+    "kunci": "D",
+    "teks": "Meminta warga menyampaikan keluhannya kepada saya saja"
+   },
+   {
+    "kunci": "E",
+    "teks": "Mengatakan bahwa pengaduan tidak akan ditindaklanjuti"
+   }
+  ],
+  "pembahasan": "Urutan skor: B (5) > D (4) > C (3) > A (2) > E (1).\nB (5) menghormati hak warga untuk mengadu dan membantu prosesnya.\nD (4) mau mendengar, tetapi menghalangi jalur resmi yang tercatat.\nC (3) memberi informasi, tetapi kurang membantu.\nA (2) menghalangi hak warga.\nE (1) memberi informasi yang menyesatkan.\nPola: hormati hak warga untuk mengadu dan bantu mereka memakai kanal resmi.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "skor_tkp": {
+   "A": 2,
+   "B": 5,
+   "C": 3,
+   "D": 4,
+   "E": 1
+  },
+  "id": "tkp-20261219-023"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Ketidaksamaan gambar",
+  "tingkat": "mudah",
+  "teks": "Empat gambar berikut mengikuti aturan yang sama. Gambar manakah yang berbeda dari yang lain?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kiri atas, pusat, kanan bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "B",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di tengah atas, kiri tengah, kanan tengah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   },
+   {
+    "kunci": "C",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kiri atas, tengah atas, kanan tengah, kanan bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "D",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kanan atas, kiri bawah, tengah bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   },
+   {
+    "kunci": "E",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kiri tengah, pusat, kiri bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   }
+  ],
+  "pembahasan": "Hitung kotak hitam pada setiap gambar. Empat gambar memiliki tepat 3 kotak hitam, sedangkan gambar C memiliki 4 kotak hitam. Jawabannya C.\nLetak kotak hitam berbeda-beda di setiap gambar, jadi letak bukan aturannya.\nCara cepat: pada soal kisi, hitung jumlah dulu sebelum memikirkan letak atau pola.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "C",
+  "id": "tiu-20261219-015"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Ketidaksamaan gambar",
+  "tingkat": "mudah",
+  "teks": "Empat gambar berikut mengikuti aturan yang sama. Gambar manakah yang berbeda dari yang lain?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"segi enam putih dengan segi enam hitam kecil di dalamnya\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"50,12 82.9,31 82.9,69 50,88 17.1,69 17.1,31\" /><polygon points=\"50,37 61.3,43.5 61.3,56.5 50,63 38.7,56.5 38.7,43.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "B",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"lingkaran putih dengan lingkaran hitam kecil di dalamnya\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><circle cx=\"50\" cy=\"50\" r=\"38\" /><circle cx=\"50\" cy=\"50\" r=\"13\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "C",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"persegi putih dengan persegi hitam kecil di dalamnya\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"80.9,19.1 80.9,80.9 19.1,80.9 19.1,19.1\" /><polygon points=\"60.6,39.4 60.6,60.6 39.4,60.6 39.4,39.4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "D",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"segitiga putih dengan segitiga hitam kecil di dalamnya\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"50,9 85.5,70.5 14.5,70.5\" /><polygon points=\"50,38 62.2,59 37.8,59\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "E",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"segi lima putih dengan persegi hitam kecil di dalamnya\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"50,12 86.1,38.3 72.3,80.7 27.7,80.7 13.9,38.3\" /><polygon points=\"60.6,39.4 60.6,60.6 39.4,60.6 39.4,39.4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   }
+  ],
+  "pembahasan": "Pada empat gambar, bentuk hitam kecil di dalam sama dengan bentuk luarnya: lingkaran dalam lingkaran, segitiga dalam segitiga, persegi dalam persegi, dan segi enam dalam segi enam.\nGambar E berisi persegi di dalam segi lima, sehingga bentuk dalam dan luarnya tidak sama. Jawabannya E.\nCara cepat: bandingkan bagian dalam dan bagian luar setiap gambar, bukan antargambar.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "E",
+  "id": "tiu-20261219-016"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Ketidaksamaan gambar",
+  "tingkat": "sedang",
+  "teks": "Empat gambar berikut mengikuti aturan yang sama. Gambar manakah yang berbeda dari yang lain?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di tengah atas, kiri bawah, kanan bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "B",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kiri atas, kanan atas, pusat\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   },
+   {
+    "kunci": "C",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kiri atas, pusat, kanan tengah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   },
+   {
+    "kunci": "D",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kiri atas, kanan atas, kiri tengah, kanan tengah, tengah bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   },
+   {
+    "kunci": "E",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di tengah atas, kiri tengah, kanan tengah, tengah bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   }
+  ],
+  "pembahasan": "Bayangkan garis tegak di tengah kisi. Pada empat gambar, kotak hitam di sisi kiri selalu punya pasangan di sisi kanan, sehingga gambar simetris kiri-kanan.\nGambar C tidak simetris: ada kotak hitam di kiri atas dan kanan tengah, tetapi pasangannya di kanan atas dan kiri tengah kosong. Jawabannya C.\nJumlah kotak hitam di setiap gambar berbeda, jadi jumlah bukan aturannya.\nCara cepat: lipat gambar secara bayangan di garis tengah. Gambar yang tidak saling menutup adalah jawabannya.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "C",
+  "id": "tiu-20261219-017"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Ketidaksamaan gambar",
+  "tingkat": "sedang",
+  "teks": "Empat gambar berikut mengikuti aturan yang sama. Gambar manakah yang berbeda dari yang lain?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"persegi berisi 3 titik hitam\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"82.5,21.5 82.5,86.5 17.5,86.5 17.5,21.5\" /><circle cx=\"50\" cy=\"50\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"42\" cy=\"63\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"63\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "B",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"segitiga berisi 4 titik hitam\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"50,10.8 87.4,75.6 12.6,75.6\" /><circle cx=\"42\" cy=\"50\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"50\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"42\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "C",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"segi lima berisi 2 titik hitam\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"50,14 88,41.6 73.5,86.4 26.5,86.4 12,41.6\" /><circle cx=\"42\" cy=\"58\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"58\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "D",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"persegi berisi 4 titik hitam\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"82.5,21.5 82.5,86.5 17.5,86.5 17.5,21.5\" /><circle cx=\"42\" cy=\"50\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"50\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"42\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"58\" cy=\"64\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "E",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"segi enam berisi 1 titik hitam\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><polygon points=\"50,14 84.6,34 84.6,74 50,94 15.4,74 15.4,34\" /><circle cx=\"50\" cy=\"58\" r=\"4.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   }
+  ],
+  "pembahasan": "Jumlah titik tidak sama dengan jumlah sisi, jadi aturannya bukan itu. Coba jumlahkan: segitiga 3 sisi + 4 titik = 7, persegi 4 sisi + 3 titik = 7, segi lima 5 sisi + 2 titik = 7, segi enam 6 sisi + 1 titik = 7.\nGambar D adalah persegi dengan 4 titik, sehingga jumlahnya 8. Jawabannya D.\nCara cepat: kalau titik makin sedikit saat sisi makin banyak, cek apakah jumlah keduanya tetap.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "D",
+  "id": "tiu-20261219-018"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Ketidaksamaan gambar",
+  "tingkat": "sulit",
+  "teks": "Empat gambar berikut mengikuti aturan yang sama. Gambar manakah yang berbeda dari yang lain?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kiri atas, kiri tengah, kiri bawah, tengah bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   },
+   {
+    "kunci": "B",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kanan atas, kanan tengah, tengah bawah, kanan bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "C",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kanan tengah, kiri bawah, tengah bawah, kanan bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   },
+   {
+    "kunci": "D",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di kiri atas, tengah atas, kanan atas, kiri tengah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /></svg>"
+   },
+   {
+    "kunci": "E",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"kisi 3 kali 3 dengan kotak hitam di tengah atas, kanan atas, kanan tengah, kanan bawah\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><rect x=\"20\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"62\" y=\"20\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"41\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"20\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"41\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" /><rect x=\"62\" y=\"62\" width=\"18\" height=\"18\" rx=\"2\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+   }
+  ],
+  "pembahasan": "Setiap gambar berisi 4 kotak hitam berbentuk huruf L. Empat di antaranya adalah huruf L yang sama, hanya diputar 90°, 180°, atau 270°.\nGambar B adalah bayangan cermin huruf L itu. Bayangan cermin tidak bisa diperoleh hanya dengan memutar, sehingga gambar B berbeda. Jawabannya B.\nCara cepat: ikuti arah \"kaki\" huruf L saat berjalan dari ujung batang. Pada bentuk yang diputar, kaki selalu berbelok ke arah yang sama (misalnya ke kiri). Pada bayangan cermin, kaki berbelok ke arah sebaliknya.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "B",
+  "id": "tiu-20261219-019"
+ },
+ {
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Ketidaksamaan gambar",
+  "tingkat": "sedang",
+  "teks": "Empat gambar berikut mengikuti aturan yang sama. Gambar manakah yang berbeda dari yang lain?",
+  "opsi": [
+   {
+    "kunci": "A",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"garis datar, tegak\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><line x1=\"14\" y1=\"50\" x2=\"86\" y2=\"50\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"86\"/></svg>"
+   },
+   {
+    "kunci": "B",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"garis datar, miring kiri, tegak\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><line x1=\"14\" y1=\"50\" x2=\"86\" y2=\"50\"/><line x1=\"16\" y1=\"16\" x2=\"84\" y2=\"84\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"86\"/></svg>"
+   },
+   {
+    "kunci": "C",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"garis datar, miring kanan, miring kiri, tegak\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><line x1=\"14\" y1=\"50\" x2=\"86\" y2=\"50\"/><line x1=\"16\" y1=\"84\" x2=\"84\" y2=\"16\"/><line x1=\"16\" y1=\"16\" x2=\"84\" y2=\"84\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"86\"/></svg>"
+   },
+   {
+    "kunci": "D",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"garis miring kanan, tegak\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><line x1=\"16\" y1=\"84\" x2=\"84\" y2=\"16\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"86\"/></svg>"
+   },
+   {
+    "kunci": "E",
+    "teks": "",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\" aria-label=\"garis miring kanan, miring kiri\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1.5\" y=\"1.5\" width=\"97\" height=\"97\" rx=\"6\"/><line x1=\"16\" y1=\"84\" x2=\"84\" y2=\"16\"/><line x1=\"16\" y1=\"16\" x2=\"84\" y2=\"84\"/></svg>"
+   }
+  ],
+  "pembahasan": "Hitung garis lurus yang melewati pusat pada setiap gambar. Empat gambar memiliki jumlah garis genap, yaitu 2, 2, 4, dan 2.\nGambar B memiliki 3 garis, satu-satunya yang ganjil. Jawabannya B.\nCara cepat: bila jumlah tidak sama persis, cek genap-ganjil.",
+  "batch": "2026-12-19",
+  "status": "aktif",
+  "dibuat_pada": "2026-12-19T01:30:00.000Z",
+  "diubah_pada": "2026-12-19T01:30:00.000Z",
+  "jawaban": "B",
+  "id": "tiu-20261219-020"
+ }
+]
