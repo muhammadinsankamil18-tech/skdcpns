@@ -65,7 +65,7 @@ opsi = ['Fajar', 'Gita', 'Hana', 'Indra', 'Joko']
 j = cek_nilai(sol, lambda s: [k for k, v in s.items() if v == 3][0], opsi, 'peringkat')
 SOAL.append(soal('TIU', 'Verbal', 'Analitis', 'sedang',
  'Lima peserta pelatihan memperoleh nilai yang berbeda-beda.\n'
- '• Nilai Indra lebih tinggi daripada Fajar.\n• Nilai Fajar lebih tinggi daripada Gita.\n• Nilai Hana paling rendah dibanding Gita.\n• Nilai Joko lebih rendah daripada Fajar tetapi lebih tinggi daripada Gita.\n'
+ '• Nilai Indra lebih tinggi daripada Fajar.\n• Nilai Fajar lebih tinggi daripada Gita.\n• Nilai Hana lebih rendah daripada Gita.\n• Nilai Joko lebih rendah daripada Fajar tetapi lebih tinggi daripada Gita.\n'
  'Siapakah yang memperoleh nilai tertinggi ketiga?',
  opsi, j,
  'Susun dari yang tertinggi. Indra lebih tinggi daripada Fajar, dan Fajar lebih tinggi daripada Gita. Joko berada di antara Fajar dan Gita. Hana lebih rendah daripada Gita.\n'

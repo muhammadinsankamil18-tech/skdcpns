@@ -1012,7 +1012,7 @@
   "topik": "Verbal",
   "subtopik": "Analitis",
   "tingkat": "sedang",
-  "teks": "Lima peserta pelatihan memperoleh nilai yang berbeda-beda.\n• Nilai Indra lebih tinggi daripada Fajar.\n• Nilai Fajar lebih tinggi daripada Gita.\n• Nilai Hana paling rendah dibanding Gita.\n• Nilai Joko lebih rendah daripada Fajar tetapi lebih tinggi daripada Gita.\nSiapakah yang memperoleh nilai tertinggi ketiga?",
+  "teks": "Lima peserta pelatihan memperoleh nilai yang berbeda-beda.\n• Nilai Indra lebih tinggi daripada Fajar.\n• Nilai Fajar lebih tinggi daripada Gita.\n• Nilai Hana lebih rendah daripada Gita.\n• Nilai Joko lebih rendah daripada Fajar tetapi lebih tinggi daripada Gita.\nSiapakah yang memperoleh nilai tertinggi ketiga?",
   "opsi": [
    {
     "kunci": "A",
